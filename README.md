@@ -1,4 +1,4 @@
-# FORWARD EARTH
+# FORWARD EARTH - PLANETARY DIVERSITY
 
 Like most people playing this game I love science fiction and this mod is a galaxy generation mod that presets the game in ways I like to play.  **Forward Earth** sets up a sort of human space where a few early space human factions start near each other.
 
