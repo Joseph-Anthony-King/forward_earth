@@ -717,20 +717,10 @@ sol_neighbor_t1 = {
 		has_ring = no
 	}
 
-	change_orbit = 45
-
 	planet = {
 		class = "pc_molten"
 		orbit_distance = 12
 		orbit_angle = 145
-		size = 6
-		has_ring = no
-	}
-
-	planet = {
-		class = "pc_barren"
-		orbit_distance = 12
-		orbit_angle = 99
 		size = 7
 		has_ring = no
 	}
@@ -738,8 +728,16 @@ sol_neighbor_t1 = {
 	planet = {
 		class = "pc_barren"
 		orbit_distance = 12
+		orbit_angle = 99
+		size = 8
+		has_ring = no
+	}
+
+	planet = {
+		class = "pc_barren"
+		orbit_distance = 12
 		orbit_angle = 110
-		size = 5
+		size = 6
 		has_ring = no
 	}
 
@@ -747,7 +745,7 @@ sol_neighbor_t1 = {
 		class = "pc_barren_cold"
 		orbit_distance = 12
 		orbit_angle = 45
-		size = 4
+		size = 5
 		has_ring = no
 	}
 
