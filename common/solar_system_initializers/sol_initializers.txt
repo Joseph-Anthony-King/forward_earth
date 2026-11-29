@@ -731,22 +731,25 @@ sol_neighbor_t1 = {
 		orbit_angle = 145
 		size = 7
 		has_ring = no
+		flags = { pd_ignore }
 	}
 
 	planet = {
-		class = "pc_barren"
+		class = "pc_pd_barren_tidally_locked"
 		orbit_distance = 12
 		orbit_angle = 99
 		size = 8
 		has_ring = no
+		flags = { pd_ignore }
 	}
 
 	planet = {
-		class = "pc_barren"
+		class = "pc_pd_barren_tidally_locked"
 		orbit_distance = 12
 		orbit_angle = 110
 		size = 6
 		has_ring = no
+		flags = { pd_ignore }
 	}
 
 	planet = {
@@ -755,6 +758,7 @@ sol_neighbor_t1 = {
 		orbit_angle = 45
 		size = 5
 		has_ring = no
+		flags = { pd_ignore }
 	}
 
 	neighbor_system = {
