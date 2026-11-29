@@ -727,7 +727,7 @@ sol_neighbor_t1 = {
 
 	planet = {
 		class = "pc_molten"
-		orbit_distance = 12
+		orbit_distance = 15
 		orbit_angle = 145
 		size = 7
 		has_ring = no
