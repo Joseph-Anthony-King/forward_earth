@@ -2189,7 +2189,7 @@ sol_neighbor_t3_1 = {
 	# Trappist-1e
 	planet = {
 		name = "NAME_Trappist_1_e"
-		class = "pc_ocean"
+		class = "pc_toxic"
 		orbit_distance = 16
 		orbit_angle = 125
 		size = 15
@@ -2199,7 +2199,7 @@ sol_neighbor_t3_1 = {
 	# Trappist-1f
 	planet = {
 		name = "NAME_Trappist_1_f"
-		class = "pc_toxic"
+		class = "pc_ocean"
 		orbit_distance = 16
 		orbit_angle = 65
 		size = 16
